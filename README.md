@@ -1,6 +1,14 @@
 Document Scanner Web App (React)
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Live Demo
+https://stellular-gingersnap-15771f.netlify.app/
+
+## How to Test
+1. Sign up with any email & password
+2. Login
+3. Upload a document image
+4. View scanned output and gallery
 
 ## Available Scripts
 
