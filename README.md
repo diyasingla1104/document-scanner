@@ -1,4 +1,4 @@
-# Getting Started with Create React App
+Document Scanner Web App (React)
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
@@ -28,6 +28,17 @@ The build is minified and the filenames include the hashes.\
 Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+
+✅ Features
+
+✔ User Authentication (Sign Up / Login)
+✔ Upload Image (JPG / PNG)
+✔ Auto document detection & perspective correction
+✔ Show Before & After
+✔ Gallery to store scanned documents
+✔ Delete single image
+✔ Clear all images
+✔ Zoom In / Zoom Out
 
 ### `npm run eject`
 
